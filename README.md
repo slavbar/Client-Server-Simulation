@@ -1,3 +1,29 @@
 # Client-Server Flow Chat App
 
-![screenshot: Demo Clients and Server](https://cdn.screencast.com/uploads/g000302vdLaewneAmowxFUYUZ5jJA/Chat.png?sv=2022-11-02&st=2023-10-05T12%3A50%3A48Z&se=2023-10-06T12%3A50%3A48Z&sr=b&sp=r&sig=IgjwYTTDY1zKD%2FWkKwLD9HO2dUgp4Ed9IvkLQ3Fa1dk%3D)
+This repository contains a client-server chat application with TCP and UDP communication, request processing, and message encryption support.
+
+## Screenshots
+
+### Chat Demo
+
+Main application view showing two chat clients connected to the server.
+
+![Chat demo showing two connected clients](docs/assets/images/Chat.png)
+
+### Server Console
+
+Console output from the server while accepting connections and processing remote messages.
+
+![Server console output](docs/assets/images/Flow%20Server.png)
+
+### Encryption and Decryption
+
+Example of encrypted payloads alongside the restored plaintext message.
+
+![Encryption and decryption example](docs/assets/images/EncryptionDecryption.png)
+
+### Command Processing Diagram
+
+Class diagram for the request processor, command factory, and request command flow.
+
+![Command processing class diagram](docs/assets/images/CommandsClassDiagram.png)
